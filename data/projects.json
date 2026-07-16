@@ -1,0 +1,125 @@
+{
+  "sectionTitle": "Portfolio",
+  "subtitle": "A selection of featured projects",
+  "projects": [
+    {
+      "title": "CloudDeploy",
+      "description": "Open-source deployment orchestrator that rolls out containerized apps with zero-downtime blue/green strategies.",
+      "longDescription": "Open-source deployment orchestrator that rolls out containerized apps with zero-downtime blue/green strategies.",
+      "category": "Software Development",
+      "technologies": [
+        "Go",
+        "Kubernetes",
+        "Docker"
+      ],
+      "icon": "fas fa-project-diagram",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "status": "Completed",
+      "role": "Developer",
+      "duration": "",
+      "client": "",
+      "github": "https://github.com/alexmorgan-dev/clouddeploy",
+      "demo": "https://github.com/alexmorgan-dev/clouddeploy",
+      "links": {
+        "github": "https://github.com/alexmorgan-dev/clouddeploy",
+        "demo": "https://github.com/alexmorgan-dev/clouddeploy",
+        "live": "https://github.com/alexmorgan-dev/clouddeploy"
+      },
+      "metrics": {
+        "users": "",
+        "performance": "",
+        "impact": ""
+      }
+    },
+    {
+      "title": "InsightBoard",
+      "description": "Real-time analytics dashboard with configurable widgets, streaming charts, and role-based access control.",
+      "longDescription": "Real-time analytics dashboard with configurable widgets, streaming charts, and role-based access control.",
+      "category": "Web Development",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "WebSockets"
+      ],
+      "icon": "fas fa-globe",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "status": "Completed",
+      "role": "Developer",
+      "duration": "",
+      "client": "",
+      "github": "https://github.com/alexmorgan-dev/insightboard",
+      "demo": "https://github.com/alexmorgan-dev/insightboard",
+      "links": {
+        "github": "https://github.com/alexmorgan-dev/insightboard",
+        "demo": "https://github.com/alexmorgan-dev/insightboard",
+        "live": "https://github.com/alexmorgan-dev/insightboard"
+      },
+      "metrics": {
+        "users": "",
+        "performance": "",
+        "impact": ""
+      }
+    },
+    {
+      "title": "PipeWorks",
+      "description": "Declarative data pipeline framework with schema validation, retries, and observability built in.",
+      "longDescription": "Declarative data pipeline framework with schema validation, retries, and observability built in.",
+      "category": "Backend Development",
+      "technologies": [
+        "Python",
+        "Kafka",
+        "PostgreSQL"
+      ],
+      "icon": "fas fa-project-diagram",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "status": "Completed",
+      "role": "Developer",
+      "duration": "",
+      "client": "",
+      "github": "https://github.com/alexmorgan-dev/pipeworks",
+      "demo": "https://github.com/alexmorgan-dev/pipeworks",
+      "links": {
+        "github": "https://github.com/alexmorgan-dev/pipeworks",
+        "demo": "https://github.com/alexmorgan-dev/pipeworks",
+        "live": "https://github.com/alexmorgan-dev/pipeworks"
+      },
+      "metrics": {
+        "users": "",
+        "performance": "",
+        "impact": ""
+      }
+    },
+    {
+      "title": "DevMetrics CLI",
+      "description": "Command-line tool that aggregates engineering metrics from GitHub and CI systems into weekly reports.",
+      "longDescription": "Command-line tool that aggregates engineering metrics from GitHub and CI systems into weekly reports.",
+      "category": "Software Development",
+      "technologies": [
+        "TypeScript",
+        "Node.js"
+      ],
+      "icon": "fas fa-project-diagram",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "status": "Completed",
+      "role": "Developer",
+      "duration": "",
+      "client": "",
+      "github": "https://github.com/alexmorgan-dev/devmetrics-cli",
+      "demo": "https://github.com/alexmorgan-dev/devmetrics-cli",
+      "links": {
+        "github": "https://github.com/alexmorgan-dev/devmetrics-cli",
+        "demo": "https://github.com/alexmorgan-dev/devmetrics-cli",
+        "live": "https://github.com/alexmorgan-dev/devmetrics-cli"
+      },
+      "metrics": {
+        "users": "",
+        "performance": "",
+        "impact": ""
+      }
+    }
+  ]
+}

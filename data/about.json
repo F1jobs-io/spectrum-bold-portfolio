@@ -1,0 +1,24 @@
+{
+  "sectionTitle": "About Me",
+  "content": [
+    "Software engineer with 5+ years of experience designing scalable web applications, cloud infrastructure, and data-driven products. I focus on clean architecture, developer experience, and shipping features that move business metrics.",
+    "Comfortable across the stack, from React frontends to distributed backend services and CI/CD automation."
+  ],
+  "highlights": [
+    {
+      "icon": "fas fa-briefcase",
+      "title": "2",
+      "description": "Companies"
+    },
+    {
+      "icon": "fas fa-project-diagram",
+      "title": "4",
+      "description": "Projects"
+    },
+    {
+      "icon": "fas fa-code",
+      "title": "19+",
+      "description": "Skills"
+    }
+  ]
+}
