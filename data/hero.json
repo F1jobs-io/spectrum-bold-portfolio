@@ -1,15 +1,15 @@
 {
   "greeting": "Hello, I'm",
-  "name": "Alex Morgan",
-  "title": "Software Engineer",
-  "summary": "Software engineer with 5+ years of experience designing scalable web applications, cloud infrastructure, and data-driven products.",
-  "description": "I focus on clean architecture, developer experience, and shipping features that move business metrics. Comfortable across the stack, from React frontends to distributed backend services and CI/CD automation.",
+  "name": "Rohan Mehta",
+  "title": "Data Engineer",
+  "summary": "Data Engineer with 5+ years building cloud data platforms and distributed ETL pipelines.",
+  "description": "I turn messy multi-source data into reliable, well-modeled warehouses that analysts and ML teams can trust. Fluent across batch and near-real-time processing with Spark, Airflow, and dbt.",
   "avatarUrl": "/avatar.png",
-  "tagline": "Software Engineer",
+  "tagline": "Data Engineer",
   "stats": [
     {
       "label": "Years Experience",
-      "value": "6+",
+      "value": "8+",
       "icon": "fas fa-briefcase"
     },
     {
@@ -42,17 +42,17 @@
   "socialLinks": [
     {
       "platform": "GitHub",
-      "url": "https://github.com/alexmorgan-dev",
+      "url": "https://github.com/rohanmehta-data",
       "icon": "fab fa-github"
     },
     {
       "platform": "LinkedIn",
-      "url": "https://linkedin.com/in/alexmorgan",
+      "url": "https://linkedin.com/in/rohanmehta",
       "icon": "fab fa-linkedin"
     },
     {
       "platform": "Email",
-      "url": "mailto:alex.morgan@example.com",
+      "url": "mailto:rohan.mehta@example.com",
       "icon": "fas fa-envelope"
     }
   ],

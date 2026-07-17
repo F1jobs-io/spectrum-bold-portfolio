@@ -5,43 +5,43 @@
       "name": "Programming Languages",
       "icon": "fas fa-code",
       "skills": [
-        "TypeScript",
         "Python",
         "SQL",
-        "Go"
+        "Scala"
       ]
     },
     {
       "name": "Frameworks & Libraries",
       "icon": "fas fa-toolbox",
       "skills": [
-        "React",
-        "Node.js",
-        "FastAPI",
-        "Next.js"
+        "PySpark",
+        "Airflow",
+        "dbt"
       ]
     },
     {
       "name": "Tools & Platforms",
       "icon": "fas fa-wrench",
       "skills": [
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "PostgreSQL",
+        "Snowflake",
+        "Delta Lake",
         "Kafka",
-        "GitHub Actions"
+        "AWS",
+        "Databricks",
+        "Docker"
       ]
     },
     {
       "name": "Technical Skills",
       "icon": "fas fa-laptop-code",
       "skills": [
-        "Distributed Systems",
-        "CI/CD",
-        "System Design",
-        "Data Pipelines",
-        "REST APIs"
+        "ETL/ELT",
+        "Data Modeling",
+        "Data Warehousing",
+        "Streaming",
+        "Star Schema",
+        "Data Quality",
+        "Semantic Layer"
       ]
     }
   ]

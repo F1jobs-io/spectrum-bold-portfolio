@@ -1,8 +1,7 @@
 {
   "sectionTitle": "About Me",
   "content": [
-    "Software engineer with 5+ years of experience designing scalable web applications, cloud infrastructure, and data-driven products. I focus on clean architecture, developer experience, and shipping features that move business metrics.",
-    "Comfortable across the stack, from React frontends to distributed backend services and CI/CD automation."
+    "Data Engineer with 5+ years building cloud data platforms and distributed ETL pipelines. I turn messy multi-source data into reliable, well-modeled warehouses that analysts and ML teams can trust. Fluent across batch and near-real-time processing with Spark, Airflow, and dbt."
   ],
   "highlights": [
     {

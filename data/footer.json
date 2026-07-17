@@ -1,18 +1,18 @@
 {
-  "text": "Designed & Built by Alex Morgan",
-  "copyright": "© 2026 Alex Morgan. All rights reserved.",
+  "text": "Designed & Built by Rohan Mehta",
+  "copyright": "© 2026 Rohan Mehta. All rights reserved.",
   "links": [
     {
       "text": "LinkedIn",
-      "href": "https://linkedin.com/in/alexmorgan"
+      "href": "https://linkedin.com/in/rohanmehta"
     },
     {
       "text": "GitHub",
-      "href": "https://github.com/alexmorgan-dev"
+      "href": "https://github.com/rohanmehta-data"
     },
     {
       "text": "Email",
-      "href": "mailto:alex.morgan@example.com"
+      "href": "mailto:rohan.mehta@example.com"
     }
   ]
 }

@@ -2,29 +2,29 @@
   "sectionTitle": "Professional Experience",
   "experiences": [
     {
-      "title": "Senior Software Engineer",
-      "company": "Acme Cloud",
+      "title": "Data Engineer",
+      "company": "Summit Data Co",
       "domain": "",
-      "period": "Jan 2023 - Present",
-      "location": "San Francisco, CA",
-      "description": "Led the redesign of a multi-tenant API platform serving 2M+ requests per day, cutting p99 latency by 45%\nBuilt CI/CD pipelines with GitHub Actions and Docker, reducing deployment time from hours to minutes\nMentored four junior engineers and established the team code review and testing standards",
+      "period": "Mar 2021 - Present",
+      "location": "San Jose, CA",
+      "description": "Built distributed ETL pipelines with Spark and Airflow processing terabytes daily\nModeled a star-schema warehouse on Snowflake powering 40+ analytics dashboards\nIntroduced dbt tests and CI that cut data incidents 35%",
       "responsibilities": [
-        "Led the redesign of a multi-tenant API platform serving 2M+ requests per day, cutting p99 latency by 45%",
-        "Built CI/CD pipelines with GitHub Actions and Docker, reducing deployment time from hours to minutes",
-        "Mentored four junior engineers and established the team code review and testing standards"
+        "Built distributed ETL pipelines with Spark and Airflow processing terabytes daily",
+        "Modeled a star-schema warehouse on Snowflake powering 40+ analytics dashboards",
+        "Introduced dbt tests and CI that cut data incidents 35%"
       ]
     },
     {
-      "title": "Software Engineer",
-      "company": "Brightline Labs",
+      "title": "Analytics Engineer",
+      "company": "Delta Stream",
       "domain": "",
-      "period": "Jun 2020 - Dec 2022",
+      "period": "Jul 2019 - Feb 2021",
       "location": "Remote",
-      "description": "Developed customer-facing dashboards in React and TypeScript used by 40k monthly active users\nDesigned event-driven data pipelines with Kafka and Python processing 10M+ events daily\nImproved automated test coverage from 40% to 85%, cutting production regressions in half",
+      "description": "Developed near-real-time ingestion with Kafka and Delta Lake for streaming analytics\nOptimized SQL and warehouse performance, cutting report runtime from hours to minutes\nPartnered with analysts to define metrics and a reusable semantic layer",
       "responsibilities": [
-        "Developed customer-facing dashboards in React and TypeScript used by 40k monthly active users",
-        "Designed event-driven data pipelines with Kafka and Python processing 10M+ events daily",
-        "Improved automated test coverage from 40% to 85%, cutting production regressions in half"
+        "Developed near-real-time ingestion with Kafka and Delta Lake for streaming analytics",
+        "Optimized SQL and warehouse performance, cutting report runtime from hours to minutes",
+        "Partnered with analysts to define metrics and a reusable semantic layer"
       ]
     }
   ]

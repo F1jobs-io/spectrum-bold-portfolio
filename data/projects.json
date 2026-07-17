@@ -3,14 +3,13 @@
   "subtitle": "A selection of featured projects",
   "projects": [
     {
-      "title": "CloudDeploy",
-      "description": "Open-source deployment orchestrator that rolls out containerized apps with zero-downtime blue/green strategies.",
-      "longDescription": "Open-source deployment orchestrator that rolls out containerized apps with zero-downtime blue/green strategies.",
-      "category": "Software Development",
+      "title": "warehouse-forge",
+      "description": "Opinionated dbt project scaffold with data-quality tests baked in.",
+      "longDescription": "Opinionated dbt project scaffold with data-quality tests baked in.",
+      "category": "Backend Development",
       "technologies": [
-        "Go",
-        "Kubernetes",
-        "Docker"
+        "Python",
+        "dbt"
       ],
       "icon": "fas fa-project-diagram",
       "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&q=80&fit=crop",
@@ -19,12 +18,12 @@
       "role": "Developer",
       "duration": "",
       "client": "",
-      "github": "https://github.com/alexmorgan-dev/clouddeploy",
-      "demo": "https://github.com/alexmorgan-dev/clouddeploy",
+      "github": "https://github.com/rohanmehta-data/warehouse-forge",
+      "demo": "https://github.com/rohanmehta-data/warehouse-forge",
       "links": {
-        "github": "https://github.com/alexmorgan-dev/clouddeploy",
-        "demo": "https://github.com/alexmorgan-dev/clouddeploy",
-        "live": "https://github.com/alexmorgan-dev/clouddeploy"
+        "github": "https://github.com/rohanmehta-data/warehouse-forge",
+        "demo": "https://github.com/rohanmehta-data/warehouse-forge",
+        "live": "https://github.com/rohanmehta-data/warehouse-forge"
       },
       "metrics": {
         "users": "",
@@ -33,28 +32,27 @@
       }
     },
     {
-      "title": "InsightBoard",
-      "description": "Real-time analytics dashboard with configurable widgets, streaming charts, and role-based access control.",
-      "longDescription": "Real-time analytics dashboard with configurable widgets, streaming charts, and role-based access control.",
-      "category": "Web Development",
+      "title": "streamflow",
+      "description": "Near-real-time ingestion framework on Kafka and Delta Lake.",
+      "longDescription": "Near-real-time ingestion framework on Kafka and Delta Lake.",
+      "category": "Software Development",
       "technologies": [
-        "React",
-        "TypeScript",
-        "WebSockets"
+        "Scala",
+        "Kafka"
       ],
-      "icon": "fas fa-globe",
+      "icon": "fas fa-project-diagram",
       "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&q=80&fit=crop",
       "featured": true,
       "status": "Completed",
       "role": "Developer",
       "duration": "",
       "client": "",
-      "github": "https://github.com/alexmorgan-dev/insightboard",
-      "demo": "https://github.com/alexmorgan-dev/insightboard",
+      "github": "https://github.com/rohanmehta-data/streamflow",
+      "demo": "https://github.com/rohanmehta-data/streamflow",
       "links": {
-        "github": "https://github.com/alexmorgan-dev/insightboard",
-        "demo": "https://github.com/alexmorgan-dev/insightboard",
-        "live": "https://github.com/alexmorgan-dev/insightboard"
+        "github": "https://github.com/rohanmehta-data/streamflow",
+        "demo": "https://github.com/rohanmehta-data/streamflow",
+        "live": "https://github.com/rohanmehta-data/streamflow"
       },
       "metrics": {
         "users": "",
@@ -63,14 +61,13 @@
       }
     },
     {
-      "title": "PipeWorks",
-      "description": "Declarative data pipeline framework with schema validation, retries, and observability built in.",
-      "longDescription": "Declarative data pipeline framework with schema validation, retries, and observability built in.",
+      "title": "metric-layer",
+      "description": "Semantic layer that keeps metric definitions consistent across BI tools.",
+      "longDescription": "Semantic layer that keeps metric definitions consistent across BI tools.",
       "category": "Backend Development",
       "technologies": [
         "Python",
-        "Kafka",
-        "PostgreSQL"
+        "SQL"
       ],
       "icon": "fas fa-project-diagram",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&q=80&fit=crop",
@@ -79,12 +76,12 @@
       "role": "Developer",
       "duration": "",
       "client": "",
-      "github": "https://github.com/alexmorgan-dev/pipeworks",
-      "demo": "https://github.com/alexmorgan-dev/pipeworks",
+      "github": "https://github.com/rohanmehta-data/metric-layer",
+      "demo": "https://github.com/rohanmehta-data/metric-layer",
       "links": {
-        "github": "https://github.com/alexmorgan-dev/pipeworks",
-        "demo": "https://github.com/alexmorgan-dev/pipeworks",
-        "live": "https://github.com/alexmorgan-dev/pipeworks"
+        "github": "https://github.com/rohanmehta-data/metric-layer",
+        "demo": "https://github.com/rohanmehta-data/metric-layer",
+        "live": "https://github.com/rohanmehta-data/metric-layer"
       },
       "metrics": {
         "users": "",
@@ -93,13 +90,13 @@
       }
     },
     {
-      "title": "DevMetrics CLI",
-      "description": "Command-line tool that aggregates engineering metrics from GitHub and CI systems into weekly reports.",
-      "longDescription": "Command-line tool that aggregates engineering metrics from GitHub and CI systems into weekly reports.",
+      "title": "sparktune",
+      "description": "Spark job profiler and partition advisor.",
+      "longDescription": "Spark job profiler and partition advisor.",
       "category": "Software Development",
       "technologies": [
-        "TypeScript",
-        "Node.js"
+        "Scala",
+        "Spark"
       ],
       "icon": "fas fa-project-diagram",
       "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&q=80&fit=crop",
@@ -108,12 +105,12 @@
       "role": "Developer",
       "duration": "",
       "client": "",
-      "github": "https://github.com/alexmorgan-dev/devmetrics-cli",
-      "demo": "https://github.com/alexmorgan-dev/devmetrics-cli",
+      "github": "https://github.com/rohanmehta-data/sparktune",
+      "demo": "https://github.com/rohanmehta-data/sparktune",
       "links": {
-        "github": "https://github.com/alexmorgan-dev/devmetrics-cli",
-        "demo": "https://github.com/alexmorgan-dev/devmetrics-cli",
-        "live": "https://github.com/alexmorgan-dev/devmetrics-cli"
+        "github": "https://github.com/rohanmehta-data/sparktune",
+        "demo": "https://github.com/rohanmehta-data/sparktune",
+        "live": "https://github.com/rohanmehta-data/sparktune"
       },
       "metrics": {
         "users": "",

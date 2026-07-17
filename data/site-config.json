@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Alex Morgan | Software Engineer",
-    "description": "Software engineer with 5+ years of experience designing scalable web applications, cloud infrastructure, and data-driven products. I focus on clean architecture, developer experience, and shipping ...",
-    "author": "Alex Morgan",
-    "keywords": "Software Engineer, Portfolio, Alex Morgan, TypeScript, Python, SQL, Go, React, Node.js, FastAPI, Next.js"
+    "title": "Rohan Mehta | Data Engineer",
+    "description": "Data Engineer with 5+ years building cloud data platforms and distributed ETL pipelines. I turn messy multi-source data into reliable, well-modeled warehouses that analysts and ML teams can trust. ...",
+    "author": "Rohan Mehta",
+    "keywords": "Data Engineer, Portfolio, Rohan Mehta, Python, SQL, Scala, PySpark, Airflow, dbt, Snowflake, Delta Lake"
   },
   "branding": {
-    "name": "Alex Morgan",
-    "tagline": "Software Engineer"
+    "name": "Rohan Mehta",
+    "tagline": "Data Engineer"
   },
   "settings": {
     "year": 2026,

@@ -1,23 +1,23 @@
 {
   "sectionTitle": "Let's Create Something Amazing",
   "subtitle": "Have a project in mind? Let's bring it to life together.",
-  "email": "alex.morgan@example.com",
-  "location": "San Francisco, CA",
+  "email": "rohan.mehta@example.com",
+  "location": "San Jose, CA",
   "availability": "Open to opportunities",
   "socialLinks": [
     {
       "platform": "GitHub",
-      "url": "https://github.com/alexmorgan-dev",
+      "url": "https://github.com/rohanmehta-data",
       "icon": "fab fa-github"
     },
     {
       "platform": "LinkedIn",
-      "url": "https://linkedin.com/in/alexmorgan",
+      "url": "https://linkedin.com/in/rohanmehta",
       "icon": "fab fa-linkedin"
     },
     {
       "platform": "Email",
-      "url": "mailto:alex.morgan@example.com",
+      "url": "mailto:rohan.mehta@example.com",
       "icon": "fas fa-envelope"
     }
   ]
