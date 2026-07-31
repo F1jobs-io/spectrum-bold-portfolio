@@ -1,3 +1,15 @@
+
+// Scale the display name down until its longest word fits the container width.
+function fitWordmark(el) {
+    if (!el) return;
+    el.style.fontSize = '';
+    let size = parseFloat(window.getComputedStyle(el).fontSize);
+    let guard = 40;
+    while (el.scrollWidth > el.clientWidth && size > 34 && guard-- > 0) {
+        size -= 3;
+        el.style.fontSize = size + 'px';
+    }
+}
 // =============================================
 // PREMIUM DARK PORTFOLIO - MAIN JS
 // STANDARDIZED VERSION - Compatible with aesthetic-portfolio JSON structure
@@ -65,6 +77,8 @@ async function loadHero() {
 
         document.getElementById('hero-greeting').textContent = greeting;
         document.getElementById('hero-name').textContent = name;
+        fitWordmark(document.getElementById('hero-name'));
+        window.addEventListener('resize', () => fitWordmark(document.getElementById('hero-name')));
         document.getElementById('hero-title').textContent = title;
         document.getElementById('hero-tagline').textContent = summary;
         document.getElementById('hero-description').textContent = description || summary;

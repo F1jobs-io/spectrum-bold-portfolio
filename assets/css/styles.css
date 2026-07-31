@@ -235,9 +235,10 @@ body {
     animation: fadeInUp 0.6s ease 0.1s backwards;
     /* Long names must wrap instead of forcing horizontal overflow */
     max-width: 100%;
-    overflow-wrap: anywhere;
-    word-break: break-word;
-    hyphens: auto;
+    /* Long surnames must never break mid-word; main.js scales the type to fit. */
+    overflow-wrap: normal;
+    word-break: keep-all;
+    hyphens: none;
 }
 
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
